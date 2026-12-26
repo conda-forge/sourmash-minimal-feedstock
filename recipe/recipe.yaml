@@ -1,5 +1,5 @@
 context:
-  version: 4.9.4
+  version: "4.10.0"
   python_check_max: "3.14"
 
 package:
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sourmash/sourmash-${{ version }}.tar.gz
-  sha256: 28889d11041e398831875c7d17a367e3e5937b095d006752e45c7f2302f4626d
+  sha256: 161ef9f60660b7439d9615673c584ed5a81d39c729581987bce1ec2095577bdd
 
 build:
-  number: 2
+  number: 0
   skip: not is_python_min
   python:
     version_independent: true
