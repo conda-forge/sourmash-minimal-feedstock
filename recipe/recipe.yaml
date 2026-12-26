@@ -84,11 +84,11 @@ requirements:
     - screed >=1.1.3,<2
     - cffi >=1.17.1
     - deprecation >=2.0.6
-    - cachetools <8
+    - cachetools >=4,<8
     - numpy
     - matplotlib-base
     - scipy
-    - bitstring <6
+    - bitstring >=3.1.9,<6
 
 tests:
   - python:
